@@ -1,0 +1,64 @@
+# -----------------------------
+# Node / Electron
+# -----------------------------
+node_modules/
+dist/
+out/
+build/
+release/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Electron temporary data
+.DS_Store
+Thumbs.db
+*.log
+*.pid
+*.seed
+*.tgz
+
+# Cache
+.cache/
+.tmp/
+temp/
+
+# -----------------------------
+# Python virtual environment
+# -----------------------------
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -----------------------------
+# JetBrains / WebStorm
+# -----------------------------
+.idea/
+*.iml
+
+# -----------------------------
+# System files
+# -----------------------------
+.env
+*.swp
+*.swo
+*.bak
+
+# -----------------------------
+# App-specific data
+# -----------------------------
+# Don’t track session/cookie files
+src/app/cookies.json
+
+# If you ever generate HTML or JS dynamically:
+src/app/*.html.tmp
+src/app/*.js.tmp
+
+# -----------------------------
+# Shell scripts outputs
+# -----------------------------
+*.sh~
